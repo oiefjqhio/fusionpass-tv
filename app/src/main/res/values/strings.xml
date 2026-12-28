@@ -2462,7 +2462,7 @@
     <string name="auth_qr_please_wait">Please wait\u2026</string>
     <string name="auth_qr_continue">Continue</string>
     <string name="auth_qr_back">Back</string>
-    <string name="auth_qr_terms_prefix">By signing up / logging in, I agree to the</string>
+    <string name="auth_qr_terms_prefix">By signing in, I agree to the</string>
     <string name="auth_qr_terms_link">Terms</string>
 
     <string name="sync_generate_title">Generate Sync Code</string>

@@ -119,8 +119,8 @@ fun AccountScreen(
                 item {
                     AccountActionCard(
                         icon = Icons.Default.Person,
-                        title = stringResource(R.string.account_signin_create_title),
-                        description = stringResource(R.string.account_signin_create_desc),
+                        title = stringResource(R.string.account_signin_email_title),
+                        description = stringResource(R.string.account_sync_description),
                         onClick = onNavigateToAuthSignIn
                     )
                 }
