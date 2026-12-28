@@ -246,6 +246,13 @@ edit(f'{J}/MainActivity.kt', [('                        if (deepLink is AppDeepL
 edit(f'{J}/MainActivity.kt', [('            val intro = launchAnimation?.takeIf { startupSplashEnabled && motionScale?.scaleFactor != 0f }\n',
      '            val intro = launchAnimation?.takeIf { false && startupSplashEnabled && motionScale?.scaleFactor != 0f } // Fusion Pass: no Nuvio intro\n')])
 
+# Accounts are made on fusionpass.shop with a pass and the server refuses sign-ups, so nothing offers one.
+edit(f'{ROOT}/app/src/main/java/com/nuvio/tv/ui/screens/account/AccountScreen.kt', [
+    ('R.string.account_signin_create_title', 'R.string.account_signin_email_title'),
+    ('R.string.account_signin_create_desc', 'R.string.account_sync_description'),
+])
+edit(f'{RES}/values/strings.xml', [('By signing up / logging in, I agree', 'By signing in, I agree')])
+
 print('rebrand: ok,', len(changed), 'files changed')
 for c in changed[:60]:
     print('  ', c)
